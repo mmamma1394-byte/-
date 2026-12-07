@@ -266,44 +266,277 @@ button{transition:background .2s ease,border-color .2s ease,transform .2s ease,b
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
 
-/* MANI NEON PREMIUM — typography, glow and motion */
-@import url('https://fonts.googleapis.com/css2?family=Estedad:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-:root{--bg:#070914;--panel:#101629;--panel2:#151d35;--panel3:#202b4a;--line:rgba(151,171,255,.17);--text:#f5f7ff;--muted:#9ba9c9;--purple:#a178ff;--purple2:#7655ff;--cyan:#53e4f4;--pink:#ff63c8;--green:#59e2b2;--shadow:0 24px 80px rgba(0,0,0,.42)}
-html,body{font-family:'Estedad','Vazirmatn',Tahoma,sans-serif;letter-spacing:0}
-button,input,textarea,.nav-item,.conversation-row{font-family:'Estedad','Vazirmatn',Tahoma,sans-serif}
-.brand-name,.hero-title,.page-title,.section-head h2{font-family:'Estedad','Vazirmatn',Tahoma,sans-serif;font-weight:900;letter-spacing:-.7px}
-.brand-sub,.eyebrow,.hero-footer{font-family:'Space Grotesk','Estedad',sans-serif;letter-spacing:1.2px}
-body{background:radial-gradient(ellipse at 12% 0%,rgba(126,79,255,.23),transparent 34%),radial-gradient(ellipse at 88% 18%,rgba(42,210,239,.13),transparent 30%),radial-gradient(ellipse at 80% 100%,rgba(255,73,190,.09),transparent 34%),#070914;background-attachment:fixed}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.13;background-image:linear-gradient(rgba(156,174,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(156,174,255,.07) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 82%)}
-.app-root{position:relative;isolation:isolate}.auth-wrap,.app-shell{position:relative;z-index:1}
-.brand-symbol{position:relative;overflow:hidden;background:linear-gradient(135deg,#c59cff,#795aff 48%,#35d9ed);box-shadow:0 0 25px rgba(139,91,255,.35),0 0 55px rgba(83,228,244,.10);animation:maniPulse 4s ease-in-out infinite}
-.brand-symbol:after{content:"";position:absolute;inset:-60% -30%;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.38) 50%,transparent 65%);transform:translateX(-100%) rotate(15deg);animation:maniShine 5.5s ease-in-out infinite}
-@keyframes maniPulse{50%{box-shadow:0 0 32px rgba(139,91,255,.5),0 0 58px rgba(83,228,244,.18)}}
-@keyframes maniShine{0%,65%,100%{transform:translateX(-100%) rotate(15deg)}82%{transform:translateX(100%) rotate(15deg)}}
-.auth-wrap{border:1px solid rgba(163,157,255,.25);background:linear-gradient(135deg,rgba(20,25,48,.97),rgba(8,15,29,.97));box-shadow:0 35px 100px rgba(0,0,0,.48),0 0 65px rgba(121,83,255,.09);animation:maniRise .7s cubic-bezier(.2,.8,.2,1) both}
-@keyframes maniRise{from{opacity:0;transform:translateY(16px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
-.auth-visual{background:radial-gradient(circle at 54% 46%,rgba(144,93,255,.31),transparent 38%),radial-gradient(circle at 90% 12%,rgba(57,220,239,.13),transparent 28%),linear-gradient(150deg,#1b1b3b,#091321 76%)}
-.auth-visual:before,.auth-visual:after{animation:maniOrbit 24s linear infinite}.auth-visual:after{animation-direction:reverse;animation-duration:19s}
-@keyframes maniOrbit{to{transform:rotate(360deg)}}
-.hero-emblem{animation:maniFloat 5s ease-in-out infinite;backdrop-filter:blur(12px);border-color:rgba(192,174,255,.42)}
-@keyframes maniFloat{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-12px) rotate(-5deg)}}
-.gradient-text{background:linear-gradient(90deg,#f1d8ff,#9c8bff 42%,#6beafa 75%,#f1a4e4);background-size:220% auto;-webkit-background-clip:text;background-clip:text;animation:maniGradient 7s linear infinite}
-@keyframes maniGradient{to{background-position:220% center}}
-.sidebar,.content{backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:linear-gradient(150deg,rgba(18,27,49,.95),rgba(9,15,29,.97));box-shadow:0 18px 55px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.035)}
-.nav-item{position:relative;overflow:hidden;font-weight:600}.nav-item:after{content:"";position:absolute;inset:0;opacity:0;background:linear-gradient(100deg,transparent,rgba(255,255,255,.06),transparent);transform:translateX(-100%);transition:transform .55s ease,opacity .2s ease}.nav-item:hover:after{opacity:1;transform:translateX(100%)}
-.nav-item.active{background:linear-gradient(100deg,rgba(139,100,255,.28),rgba(48,195,229,.11));box-shadow:inset -3px 0 #ad91ff,0 5px 22px rgba(113,81,255,.10)}
-.page-title{text-shadow:0 0 22px rgba(154,125,255,.16)}
-.info-card,.story-card,.conversation-row,.modal,.icon-btn,.attach-btn,.new-button{transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s ease,border-color .22s ease,background .22s ease}
-.info-card{position:relative;overflow:hidden}.info-card:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle at 0% 0%,rgba(139,111,255,.16),transparent 55%);transition:opacity .25s ease}.info-card:hover:before{opacity:1}
-.info-card:hover,.story-card:hover{transform:translateY(-5px);border-color:rgba(164,184,255,.34);box-shadow:0 18px 38px rgba(0,0,0,.25),0 0 24px rgba(126,99,255,.08)}
-.conversation-row:hover{transform:translateX(-3px)}
-.message{animation:maniMessageIn .28s ease both}.message.mine{box-shadow:0 7px 22px rgba(91,74,210,.13),inset 0 1px rgba(255,255,255,.055)}
-@keyframes maniMessageIn{from{opacity:0;transform:translateY(7px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
-.send-btn,.primary-btn{position:relative;overflow:hidden}.send-btn{box-shadow:0 7px 22px rgba(105,91,239,.27),inset 0 1px rgba(255,255,255,.2)}
-.send-btn:after,.primary-btn:after{content:"";position:absolute;top:-40%;bottom:-40%;left:-55%;width:35%;transform:rotate(20deg);background:rgba(255,255,255,.22);transition:left .55s ease;pointer-events:none}.send-btn:hover:after,.primary-btn:hover:after{left:130%}
-.primary-btn:hover{box-shadow:0 12px 32px rgba(105,91,239,.34),0 0 20px rgba(83,228,244,.08)}
-.field input:focus,.field textarea:focus,.search-input:focus,.composer input:focus{border-color:rgba(126,208,255,.72);box-shadow:0 0 0 3px rgba(107,128,255,.13),0 0 22px rgba(83,228,244,.07)}
-.modal-backdrop{animation:maniFade .2s ease both}.modal{animation:maniModal .25s cubic-bezier(.2,.8,.2,1) both}
-@keyframes maniFade{from{opacity:0}to{opacity:1}}@keyframes maniModal{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
-@media(max-width:650px){body:before{background-size:30px 30px;opacity:.09}.nav-item:hover{transform:none}}
-@media(prefers-reduced-motion:reduce){.brand-symbol,.brand-symbol:after,.auth-wrap,.auth-visual:before,.auth-visual:after,.hero-emblem,.gradient-text,.message,.modal,.modal-backdrop{animation:none!important}}
+/* =========================================================
+   MANI MESSENGER — SIGNATURE EDITION
+   Premium typography, animated glow, glass surfaces & polish
+   Append-only layer: keeps existing HTML/JS selectors intact
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Estedad:wght@300;400;500;600;700;800;900&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+
+:root{
+  --bg:#070914;
+  --panel:#0e1628;
+  --panel2:#14213a;
+  --panel3:#1b2c49;
+  --line:rgba(163,184,255,.16);
+  --text:#f7f8ff;
+  --muted:#a3afca;
+  --purple:#a78bfa;
+  --purple2:#7657f5;
+  --cyan:#63e4f5;
+  --pink:#ff79c6;
+  --green:#58e0b0;
+  --shadow:0 28px 90px rgba(0,0,0,.42);
+  --glow:0 0 34px rgba(139,108,255,.20);
+}
+
+html,body{
+  font-family:'Estedad','Vazirmatn',Tahoma,sans-serif;
+  font-feature-settings:"ss01" on;
+  text-rendering:optimizeLegibility;
+}
+body{
+  background:
+    radial-gradient(ellipse at 12% 8%,rgba(119,83,255,.20),transparent 32%),
+    radial-gradient(ellipse at 88% 18%,rgba(56,213,238,.13),transparent 29%),
+    radial-gradient(ellipse at 70% 100%,rgba(255,91,200,.08),transparent 34%),
+    #070914;
+  background-attachment:fixed;
+}
+::selection{background:rgba(143,111,255,.42);color:#fff}
+
+/* Soft animated ambient light */
+body:before{
+  content:"";
+  position:fixed;
+  inset:-35%;
+  z-index:-1;
+  pointer-events:none;
+  background:conic-gradient(from 120deg,transparent 0 28%,rgba(91,217,239,.045),transparent 45% 68%,rgba(154,111,255,.055),transparent 82%);
+  filter:blur(70px);
+  animation:maniAmbient 24s linear infinite;
+}
+@keyframes maniAmbient{to{transform:rotate(360deg)}}
+
+.brand-symbol{
+  position:relative;
+  isolation:isolate;
+  border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 9px 30px rgba(117,96,245,.34),inset 0 1px 0 rgba(255,255,255,.30);
+}
+.brand-symbol:after{
+  content:"";
+  position:absolute;
+  inset:-5px;
+  border:1px solid rgba(112,218,255,.25);
+  border-radius:inherit;
+  z-index:-1;
+  animation:brandPulse 3s ease-in-out infinite;
+}
+@keyframes brandPulse{50%{transform:scale(1.13);opacity:.25}}
+
+.brand-name{
+  font-weight:900;
+  letter-spacing:1.6px;
+  background:linear-gradient(100deg,#fff 12%,#c7b5ff 52%,#82eaff);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.brand-sub{letter-spacing:2.5px}
+
+.auth-wrap,.sidebar,.content,.modal{
+  backdrop-filter:blur(22px) saturate(135%);
+  -webkit-backdrop-filter:blur(22px) saturate(135%);
+}
+.auth-wrap{
+  border:1px solid rgba(183,174,255,.22);
+  box-shadow:0 35px 110px rgba(0,0,0,.48),0 0 65px rgba(110,86,255,.09);
+}
+.auth-visual{
+  background:
+    radial-gradient(circle at 50% 45%,rgba(147,105,255,.27),transparent 38%),
+    radial-gradient(circle at 85% 12%,rgba(65,216,245,.12),transparent 30%),
+    linear-gradient(145deg,#1b1b3a,#0b1425 78%);
+}
+.hero-emblem{
+  position:relative;
+  animation:heroFloat 6s ease-in-out infinite;
+  border:1px solid rgba(207,190,255,.38);
+  box-shadow:0 24px 80px rgba(126,74,255,.25),inset 0 0 50px rgba(127,96,255,.15);
+}
+@keyframes heroFloat{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-12px) rotate(-5deg)}}
+.hero-title{font-weight:900;line-height:1.35}
+.gradient-text{
+  background:linear-gradient(90deg,#e4d7ff,#8cecff 55%,#ffb4e2);
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+.auth-card h1,.page-title,.section-head h2{font-weight:900}
+
+.field input,.field textarea,.search-input,.composer input{
+  transition:border-color .22s ease,box-shadow .22s ease,transform .22s ease,background .22s ease;
+}
+.field input:focus,.field textarea:focus,.search-input:focus,.composer input:focus{
+  background:rgba(13,19,36,.98);
+  box-shadow:0 0 0 4px rgba(145,111,255,.12),0 0 25px rgba(110,185,255,.08);
+  transform:translateY(-1px);
+}
+.primary-btn{
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+  border:1px solid rgba(255,255,255,.17);
+  background:linear-gradient(105deg,#986dff 0%,#6d63f4 48%,#31a9d2 100%);
+  box-shadow:0 10px 28px rgba(105,91,239,.27),inset 0 1px 0 rgba(255,255,255,.22);
+}
+.primary-btn:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  transform:translateX(-120%);
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.22),transparent);
+  transition:transform .65s ease;
+  z-index:-1;
+}
+.primary-btn:hover:before{transform:translateX(120%)}
+.primary-btn:active,.send-btn:active,.icon-btn:active{transform:scale(.97)}
+
+.sidebar,.content{
+  border:1px solid rgba(163,184,255,.17);
+  box-shadow:0 18px 55px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.025);
+}
+.sidebar{
+  background:linear-gradient(165deg,rgba(18,28,49,.97),rgba(9,16,30,.97));
+}
+.content{
+  background:linear-gradient(145deg,rgba(17,27,47,.97),rgba(9,16,29,.97));
+}
+.content-header,.chat-top{
+  background:linear-gradient(90deg,rgba(255,255,255,.025),rgba(255,255,255,.005));
+}
+.nav-item{
+  font-weight:600;
+  position:relative;
+  overflow:hidden;
+}
+.nav-item.active{
+  background:linear-gradient(100deg,rgba(146,111,255,.25),rgba(67,205,238,.11));
+  box-shadow:inset -3px 0 #b29aff,0 7px 22px rgba(0,0,0,.13);
+}
+.nav-item.active:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.055),transparent);
+  pointer-events:none;
+}
+.nav-item:hover{transform:translateX(-2px)}
+
+.avatar{
+  border:1px solid rgba(255,255,255,.22);
+  background:linear-gradient(145deg,#b08aff,#6969f4 58%,#39c5dc);
+  box-shadow:0 7px 20px rgba(94,103,230,.30),inset 0 1px 0 rgba(255,255,255,.25);
+}
+.status-pill{
+  box-shadow:0 0 18px rgba(72,210,157,.08);
+}
+.online-dot{filter:drop-shadow(0 0 5px rgba(85,224,176,.8))}
+
+.conversation-row{
+  transition:background .2s ease,border-color .2s ease,transform .2s ease;
+}
+.conversation-row:hover{transform:translateX(-2px)}
+.conversation-row.active{
+  box-shadow:inset -2px 0 rgba(177,151,255,.9),0 7px 20px rgba(0,0,0,.10);
+}
+.conversation-title{font-weight:800}
+.conversation-preview{line-height:1.7}
+
+.message{
+  border-color:rgba(176,164,255,.16);
+  box-shadow:0 7px 22px rgba(0,0,0,.14),inset 0 1px 0 rgba(255,255,255,.025);
+  animation:messageEnter .24s ease both;
+}
+.message.mine{
+  border-color:rgba(151,144,255,.27);
+  background:linear-gradient(135deg,rgba(126,91,235,.52),rgba(39,143,190,.34));
+}
+@keyframes messageEnter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.message-time{opacity:.82}
+.composer{
+  background:linear-gradient(180deg,rgba(8,13,23,.28),rgba(8,13,23,.72));
+  backdrop-filter:blur(14px);
+}
+.send-btn{
+  border:1px solid rgba(255,255,255,.2);
+  background:linear-gradient(135deg,#a17aff,#6b70f4 58%,#36b9d8);
+  box-shadow:0 7px 22px rgba(105,91,239,.28),inset 0 1px 0 rgba(255,255,255,.2);
+}
+.send-btn:hover{filter:brightness(1.12);transform:translateY(-2px) scale(1.025)}
+
+.info-card,.story-card{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(145deg,rgba(31,43,69,.92),rgba(13,22,39,.97));
+}
+.info-card:before,.story-card:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(120deg,rgba(255,255,255,.055),transparent 35%);
+  opacity:.65;
+}
+.info-card:hover,.story-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(143,207,255,.35);
+  box-shadow:0 18px 38px rgba(0,0,0,.24),0 0 24px rgba(121,105,255,.08);
+}
+.story-media{position:relative}
+.story-media:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,transparent 55%,rgba(4,8,18,.28));
+  pointer-events:none;
+}
+.story-card-foot{position:relative;z-index:1}
+
+.modal{
+  box-shadow:0 35px 100px rgba(0,0,0,.55),0 0 55px rgba(122,99,255,.12);
+  animation:modalIn .22s ease both;
+}
+@keyframes modalIn{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
+  outline:2px solid var(--cyan);
+  outline-offset:3px;
+}
+.footer-note{letter-spacing:.25px}
+
+/* Refined selection and loading states */
+.loading-screen{background:radial-gradient(circle,rgba(114,91,255,.10),transparent 45%)}
+.spinner{
+  border-width:3px;
+  border-top-color:var(--cyan);
+  box-shadow:0 0 22px rgba(99,228,245,.13);
+}
+
+/* Responsive fine tuning */
+@media(max-width:980px){
+  .sidebar,.content{box-shadow:0 10px 30px rgba(0,0,0,.20)}
+}
+@media(max-width:650px){
+  .hero-title{line-height:1.4}
+  .auth-wrap{border-color:rgba(183,174,255,.18)}
+  .content-header{gap:9px}
+  .page-caption{line-height:1.7}
+  .message{line-height:1.85}
+  .conversation-row:hover,.nav-item:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  body:before,.brand-symbol:after,.hero-emblem{animation:none!important}
+  .message,.modal{animation:none!important}
+}
