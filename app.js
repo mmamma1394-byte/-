@@ -6,8 +6,8 @@
   const app = $('#app');
   // فقط این سه مقدار عمومی/آدرس را تنظیم کن؛ کلید محرمانه را اینجا قرار نده.
   const config = {
-    SUPABASE_URL: "https://YOUR_PROJECT_ID.supabase.co",
-    SUPABASE_PUBLISHABLE_KEY: "YOUR_SUPABASE_PUBLISHABLE_KEY",
+    SUPABASE_URL: "https://vnxmvoyseaipzsbjjwob.supabase.co",
+    SUPABASE_PUBLISHABLE_KEY: "sb_publishable_AybzlsH4T7Y12kJTmWJ5PA_syggfxnX",
     PYTHON_API_URL: ""
   };
   const navItems = [
