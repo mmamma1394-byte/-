@@ -109,3 +109,147 @@ html,body{background:#dfe6ed;color:var(--text);font-family:'Vazirmatn',Tahoma,sa
   .chat-area{display:flex;position:relative;inset:auto;z-index:auto;min-height:0;height:100%}
   .message-list{min-height:0;max-height:none}
 }
+
+
+/* RYVEX message bubbles — Telegram-style refinement */
+.message-list{
+  direction:rtl;
+  align-items:stretch;
+  gap:7px;
+  padding:22px clamp(14px,4vw,48px) 28px;
+  background-color:#dce6ed;
+  background-image:
+    radial-gradient(circle at 18px 18px,rgba(101,132,153,.10) 1px,transparent 1.2px),
+    radial-gradient(circle at 9px 9px,rgba(255,255,255,.55) 1px,transparent 1.2px);
+  background-size:34px 34px,34px 34px;
+}
+.message{
+  position:relative;
+  align-self:flex-end;
+  width:fit-content;
+  min-width:64px;
+  max-width:min(76%,580px);
+  margin:2px 0;
+  padding:8px 11px 5px;
+  color:#18232c;
+  background:#fff;
+  border:1px solid rgba(30,55,72,.035);
+  border-radius:13px 13px 13px 4px;
+  box-shadow:0 1px 1px rgba(30,55,72,.10);
+  font-size:14px;
+  line-height:1.55;
+  overflow:visible;
+}
+.message.mine{
+  align-self:flex-start;
+  color:#172b25;
+  background:#e2ffc9;
+  border:1px solid rgba(63,121,62,.045);
+  border-radius:13px 13px 4px 13px;
+  box-shadow:0 1px 1px rgba(30,70,42,.09);
+}
+.message-body{
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  line-height:1.65;
+  font-size:14px;
+}
+.message-meta{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:5px;
+  direction:ltr;
+  margin-top:3px;
+  color:#82918b;
+  font-size:10px;
+  line-height:1.2;
+  white-space:nowrap;
+}
+.message.mine .message-meta{color:#70927a}
+.receipt-mark{font-size:12px;letter-spacing:-3px;color:#8b9b93}
+.receipt-mark.read{color:#3390ec}
+.message-tools{
+  position:absolute;
+  top:4px;
+  left:5px;
+  z-index:2;
+  display:flex;
+  gap:2px;
+  margin:0;
+  padding:2px;
+  border-radius:9px;
+  background:rgba(255,255,255,.92);
+  box-shadow:0 1px 5px rgba(26,48,65,.12);
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .14s ease;
+}
+.message-tools button,.quick-reactions button{
+  min-width:23px;
+  border:0;
+  border-radius:6px;
+  padding:3px 5px;
+  color:#607382;
+  background:rgba(50,90,120,.07);
+  font-size:11px;
+}
+.message:hover .message-tools,
+.message:focus-within .message-tools{
+  opacity:1;
+  pointer-events:auto;
+}
+.message-tools button:hover,.quick-reactions button:hover{
+  color:#2785d5;
+  background:#e8f3fc;
+}
+.message .reply-quote{
+  margin:0 0 6px;
+  padding:5px 8px;
+  border-right:3px solid #3390ec;
+  border-radius:7px;
+  background:rgba(51,144,236,.09);
+  font-size:11px;
+}
+.message .reply-quote strong{display:block;color:#2785d5;margin-bottom:2px}
+.message .reply-quote span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.message .image-attachment,.message .media-attachment,.message .file-attachment{margin-top:5px}
+.message .message-image{max-height:360px;border-radius:10px}
+.message .reaction-list{margin-top:5px}
+.message .quick-reactions{margin-top:4px}
+.typing-indicator{
+  align-self:flex-end;
+  margin:2px 0;
+  padding:5px 12px;
+  border-radius:12px;
+  background:#fff;
+  color:#3390ec;
+  font-size:11px;
+}
+.composer{
+  flex:0 0 auto;
+  background:#fff;
+  padding:10px 15px;
+  border-top:1px solid #e8edf2;
+}
+.composer input[type=text]{
+  min-height:44px;
+  border-radius:24px;
+  background:#f1f4f7;
+  font-size:14px;
+}
+.send-btn{flex:0 0 44px}
+@media(hover:none){
+  .message-tools{position:static;opacity:.72;pointer-events:auto;background:transparent;box-shadow:none;padding:0 0 3px;justify-content:flex-start}
+  .message-tools button{background:rgba(50,90,120,.06)}
+}
+@media(max-width:760px){
+  .message-list{gap:6px;padding:13px 10px 18px}
+  .message{max-width:86%;padding:7px 10px 5px;font-size:13px}
+  .message-body{font-size:13px;line-height:1.6}
+  .message-meta{font-size:9px}
+  .message .message-image{max-height:280px}
+  .composer{padding:8px 9px;gap:6px}
+  .composer input[type=text]{min-height:42px;font-size:13px;padding:10px 14px}
+}
