@@ -101,3 +101,11 @@ html,body{background:#dfe6ed;color:var(--text);font-family:'Vazirmatn',Tahoma,sa
 }
 @media(max-width:420px){.chat-person strong{font-size:12px}.chat-actions .icon-btn{width:34px;height:34px}.message-list{gap:7px}.composer{gap:5px}.send-btn{width:39px;height:39px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Mobile: keep the conversation list and active chat both reachable */
+@media(max-width:760px){
+  .workspace{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(150px,34%) minmax(0,1fr);position:relative}
+  .conversation-list{display:block;position:relative;inset:auto;z-index:auto;max-height:none;min-height:0;overflow:auto;border:0;border-bottom:1px solid #e8edf2;padding:10px;background:#fff}
+  .chat-area{display:flex;position:relative;inset:auto;z-index:auto;min-height:0;height:100%}
+  .message-list{min-height:0;max-height:none}
+}
